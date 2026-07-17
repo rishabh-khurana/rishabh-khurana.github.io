@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/0jw9y4d58eo3z.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[[["$","p",null,{"children":["Hi, I'm Rish ",["$","span",null,{"role":"img","aria-label":"waving hand","children":"👋"}],", a full-stack Software Engineer with 9+ years of turning coffee into code across enterprise product teams, scrappy startups, and leading banks (by way of digital consulting firms). My happy place? Building secure, reliable, and scalable web applications with React, React Native, and Node.js."]}],["$","p",null,{"children":"I love owning features end to end, from that first napkin-sketch refinement all the way through testing, deployment, and production support (yes, even the 2 a.m. pages). Along the way I've built and designed the processes that let teams ship with continuous delivery while keeping maximum uptime on the services I own."}]],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"WKCA1fLCTxsuZnTijMIYO"}
+4:null
